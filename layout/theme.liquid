@@ -8,8 +8,8 @@
     {{ content_for_header }}
   </head>
   <body>
-    <header><h1>This is the Header.</h1></header>
+    <header>{% sections 'header-group' %}</header>
     <main>{{ content_for_layout }}</main>
-    <footer></footer>
+    <footer>{% sections 'footer-group' %}</footer>
   </body>
 </html>
